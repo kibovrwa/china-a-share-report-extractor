@@ -1,0 +1,32 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python/runtime artifacts
+__pycache__/
+.pycache/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# macOS/editor artifacts
+.DS_Store
+.idea/
+.vscode/
+
+# User data and generated outputs
+data/
+reports/
+dist/
+*.zip
+*.pdf
+*.PDF
+*.csv.tmp
+
+# Legacy local prototypes
+extract_product_metrics.py
+
+# Local caches
+_llm_cache/
